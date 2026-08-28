@@ -67,8 +67,12 @@
       <img src="https://github-readme-stats-fast.vercel.app/api?username=parth-tussle&show_icons=true&theme=tokyonight&hide_border=true&title_color=00D4FF&icon_color=00D4FF&bg_color=0d1117" height="170" alt="GitHub Stats"/>
     </td>
     <td align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=parth-tussle&theme=tokyonight&hide_border=true&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&background=0d1117" height="170" alt="GitHub Streak"/>
-    </td>
+  <img
+    src="https://github-readme-stats-fast.vercel.app/api/streak?username=parth-tussle&theme=tokyonight"
+    height="170"
+    alt="GitHub Streak"
+  />
+</td>
   </tr>
   <tr>
     <td align="center">
